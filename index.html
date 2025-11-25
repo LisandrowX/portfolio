@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lisandro Meza - Desarrollador</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">Lisandro Meza</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portafolio">Portafolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="img/foto.png" alt="Lisandro Meza" class="hero-image hero-image-circle" onerror="this.style.display='none'">
+                <h1>¡Hola! Soy Lisandro Meza</h1>
+                <p class="typing-text">Desarrollador en Formación</p>
+                <p>Apasionado por la tecnología y el desarrollo de software.<br>Transformando ideas en código con dedicación y creatividad.</p>
+                <div class="mt-4">
+                    <a href="#portafolio" class="btn btn-primary-custom me-3">Ver Proyectos</a>
+                    <a href="#contacto" class="btn btn-outline-light">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section id="habilidades" class="section">
+            <div class="container">
+                <h2 class="section-title">Habilidades Técnicas</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="skill-card">
+                            <div class="skill-name">
+                                <i class="fab fa-html5"></i> HTML
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="skill-card">
+                            <div class="skill-name">
+                                <i class="fab fa-css3-alt"></i> CSS
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="skill-card">
+                            <div class="skill-name">
+                                <i class="fab fa-js"></i> JavaScript
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="15%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="skill-card">
+                            <div class="skill-name">
+                                <i class="fab fa-python"></i> Python
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="skill-card">
+                            <div class="skill-name">
+                                <i class="fab fa-java"></i> Java
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" role="progressbar" style="width: 0%" data-width="60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="section">
+            <div class="container">
+                <h2 class="section-title">Mis Proyectos</h2>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h3>Sistema de Gestión de ferretería</h3>
+                            <p>Aplicación para administrar inventario de ferretería con registro de productos, alertas de stock bajo y cálculo de inversión.</p>
+                            <span class="project-tech"><i class="fab fa-java"></i> Java</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h3>Tres en Raya</h3>
+                            <p>Juego clásico para dos jugadores con interfaz gráfica. Detecta victorias, empates y permite reiniciar partidas.</p>
+                            <span class="project-tech"><i class="fab fa-java"></i> Java</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Calculadora de Notas</h3>
+                            <p>Herramienta para calcular notas finales, acumuladas y mínimas requeridas para aprobar asignaturas universitarias.</p>
+                            <span class="project-tech"><i class="fab fa-java"></i> Java</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-spell-check"></i>
+                            </div>
+                            <h3>Juego del Ahorcado</h3>
+                            <p>Juego clásico de adivinar palabras con 6 intentos máximos. Interfaz intuitiva y divertida.</p>
+                            <span class="project-tech"><i class="fab fa-java"></i> Java</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h3>Calculadora Básica</h3>
+                            <p>Aplicación que realiza operaciones aritméticas básicas: suma, resta, multiplicación y división.</p>
+                            <span class="project-tech"><i class="fab fa-java"></i> Java</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="contact-info">
+                            <h3 class="mb-4">Información de Contacto</h3>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Ubicación:</strong><br>
+                                    <small>Barranquilla, Colombia</small>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>Email Personal:</strong><br>
+                                    <a href="mailto:lisandrojr@example.com">lisandrojr@example.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong>Teléfono/WhatsApp:</strong><br>
+                                    <a href="tel:+573123456789">+57 312 345 6789</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <div>
+                                    <strong>GitHub:</strong><br>
+                                    <a href="https://github.com/LisandrowX" target="_blank">@LisandrowX</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Disponibilidad:</strong><br>
+                                    Lun - Vie: 9:00 AM - 6:00 PM (GMT-5)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="contact-form">
+                            <h3 class="mb-4">Envíame un Mensaje</h3>
+                            <p>¿Tienes un proyecto en mente? ¡Hablemos!</p>
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Tu Nombre" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Tu Email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="5" placeholder="Tu Mensaje" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom w-100">
+                                    <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links mb-3">
+                <a href="https://github.com/" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://x.com/" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <p>&copy; 2025 Lisandro Meza. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
